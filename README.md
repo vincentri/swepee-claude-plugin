@@ -25,3 +25,7 @@ You can also just ask: "send this plan to dana@acme.com for approval", "any feed
 - Docs: https://swepee.com/docs
 - Privacy: https://swepee.com/privacy
 - Support: hi@swepee.com
+
+## License
+
+MIT. See [LICENSE](LICENSE).
