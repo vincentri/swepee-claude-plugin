@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "swepee": {
+      "type": "http",
+      "url": "https://swepee.com/mcp/account"
+    }
+  }
+}

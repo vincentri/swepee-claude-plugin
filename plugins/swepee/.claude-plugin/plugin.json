@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "swepee",
+  "version": "0.1.0",
+  "description": "Publish your agent's work to a Swepee link people review without signing up, get their comments and approvals back, and carry discussions between AI apps as Memories.",
+  "author": {
+    "name": "Swepee",
+    "url": "https://swepee.com"
+  },
+  "homepage": "https://swepee.com/docs",
+  "keywords": [
+    "review",
+    "feedback",
+    "approval",
+    "artifacts",
+    "sharing",
+    "memories"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://swepee.com/privacy",
+  "termsOfServiceUrl": "https://swepee.com/terms"
+}

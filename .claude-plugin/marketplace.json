@@ -1,0 +1,15 @@
+{
+  "name": "swepee",
+  "description": "Swepee for Claude Code: share agent work for human review and approval.",
+  "owner": {
+    "name": "Swepee",
+    "url": "https://swepee.com"
+  },
+  "plugins": [
+    {
+      "name": "swepee",
+      "source": "./plugins/swepee",
+      "description": "Share agent work for human review and approval, and carry discussions between AI apps."
+    }
+  ]
+}
