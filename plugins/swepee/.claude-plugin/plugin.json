@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "swepee",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Publish your agent's work to a Swepee link people review without signing up, get their comments and approvals back, and carry discussions between AI apps as Memories.",
   "author": {
     "name": "Swepee",
