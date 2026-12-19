@@ -1,6 +1,6 @@
 ---
 name: swepee
-description: Share work with people for review and approval through Swepee, and bring their feedback back. Use when the user wants someone to look at, comment on or sign off on something you made ("send this to Dana for review", "get approval from the team", "share a link to this plan/page/deck/diff"), asks what reviewers said ("any feedback?", "did they approve?"), or wants to save or continue an AI discussion as a Memory. Also use when Swepee tools fail to connect or ask to sign in.
+description: Share work with people for review and approval through Swepee, and bring their feedback back. Use when the user wants someone to look at, comment on or sign off on something you made ("send this to Dana for review", "get approval from the team", "share a link to this plan/page/deck/diff"), asks what reviewers said ("any feedback?", "did they approve?"), or wants to save or continue an AI discussion as a Memory. Also use when the user wants to sign in to Swepee, or Swepee tools fail to connect or ask to sign in.
 ---
 
 # Swepee
@@ -27,8 +27,8 @@ The Swepee server's own instructions and tool descriptions are the reference for
 
 ## Connection and sign-in
 
-This plugin connects to `https://swepee.com/mcp/account`. The first time a Swepee tool runs, Claude Code opens a browser for the user to sign in and choose Personal or a team.
+This plugin connects to `https://swepee.com/mcp`, which works without an account: publishing returns an `edit_token` to keep in `.swepee.json`, and links last 3 days. The inbox, `list_my_artifacts` and memories need an account.
 
-- **Tools fail or ask to authenticate:** tell the user to run `/mcp`, select `swepee` and choose Authenticate.
+- **Signing in:** when the user asks, or a tool says it needs an account, ask whether they want to sign in (free), then call `sign_in`. Claude Code then asks them to run `/mcp`, select `swepee` and choose Authenticate; a browser opens to sign in and pick Personal or a team. Call `sign_in` again afterwards to confirm.
 - **They'd rather use an API key:** they create one in Swepee → Dashboard → API keys. The dashboard shows the exact `claude mcp add` command.
 - **Artifacts published before signing in:** `claim_artifact` adds them to the account, using the `edit_token` values in `.swepee.json`.

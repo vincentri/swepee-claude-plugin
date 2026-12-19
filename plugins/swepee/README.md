@@ -9,7 +9,7 @@ Publish what Claude makes (pages, docs, slides, diagrams, tables, code changes, 
 /plugin install swepee@swepee
 ```
 
-The first time a Swepee tool runs, a browser opens to sign in to Swepee (free) and pick Personal or a team. If it doesn't, run `/mcp`, select `swepee` and choose Authenticate, or run `/swepee:connect`.
+It works right away, without an account. To keep links longer and use the inbox, run `/swepee:connect` or ask Claude to sign you in to Swepee (free): run `/mcp`, select `swepee` and choose Authenticate, then sign in and pick Personal or a team in the browser that opens.
 
 ## Commands
 
@@ -17,7 +17,7 @@ The first time a Swepee tool runs, a browser opens to sign in to Swepee (free) a
 - `/swepee:inbox`: what reviewers said since you last looked.
 - `/swepee:fix [what]`: work through the open comments: shows you the plan first, marks each comment "working on it", publishes one new version, and replies in each thread with what changed. Reviewers can write `@agent …` in a comment to ask Claude directly; those come first.
 - `/swepee:approve [what] [emails]`: ask people to approve. Each gets an email, and their approval counts when they approve signed in.
-- `/swepee:connect`: connect your account, or fix the connection.
+- `/swepee:connect`: sign in to your Swepee account, or fix the connection.
 
 You can also just ask: "send this plan to dana@acme.com for approval", "any feedback on the launch page?", "fix what Dana asked for".
 
